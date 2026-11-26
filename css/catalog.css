@@ -299,3 +299,16 @@
 }
 @keyframes catalog-category-marquee{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.catalog-jump-track{animation-name:catalog-category-marquee!important;animation-duration:40s!important;animation-timing-function:linear!important;animation-iteration-count:infinite!important}}
+
+/* Use a category-specific hero so each landing page image matches its topics. */
+body.category-joint-mobility .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/service-joint.jpg')}
+body.category-conditions-inflammation .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/service-inflammation.jpg')}
+body.category-specialist-treatments .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/service-treatments.jpg')}
+body.category-pharmacy-diagnostics .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/facility-pharmacy.jpg')}
+body.category-integrative-care .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/facility-integrative.jpg')}
+body.category-specialty-regenerative .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/facility-specialty.jpg')}
+body.category-hospital-emergency .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/facility-hospital.jpg')}
+
+/* Keep the entire hero photograph inside the frame instead of cropping it. */
+.catalog-hero{background-size:100% 100%,auto 100%;background-position:center,right center;background-color:#07172f}
+@media(max-width:650px){.catalog-hero{background-size:100% 100%,100% auto;background-position:center,center bottom}}

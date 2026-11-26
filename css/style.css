@@ -1944,10 +1944,10 @@ button {
 @media(max-width:520px){.mission-grid,.values-grid,.strength-grid,.timeline,.contact-info-grid{grid-template-columns:1fr}.timeline-item{padding-top:42px}.message-points,.approach-points{grid-template-columns:1fr}.intro-image,.story-image,.different-image,.intro-image img,.story-image img,.different-image img,.commitment-grid>img,.philosophy-grid>img,.quality-grid>img{min-height:240px}.contact-form{padding:22px 17px}.info-card{padding:22px}.cta-actions{width:100%;flex-direction:column;align-items:stretch}.cta-actions .btn{width:100%}}
 
 /* Larger, easier-to-read navigation labels across every page */
-.nav-links{gap:clamp(14px,1.65vw,24px)}
+.nav-links{gap:clamp(16px,1.85vw,28px)}
 .nav-links>li>a{font-size:14px}
 .appointment-btn{font-size:12px}
-@media(max-width:1150px) and (min-width:901px){.nav-links{gap:12px}.nav-links>li>a{font-size:12.5px}.logo img{width:135px}.appointment-btn{font-size:11px;padding:12px 14px}}
+@media(max-width:1150px) and (min-width:901px){.nav-links{gap:14px}.nav-links>li>a{font-size:12.5px}.logo img{width:135px}.appointment-btn{font-size:11px;padding:12px 14px}}
 @media(max-width:900px){.nav-links>li>a{font-size:14px;padding:15px 0}.appointment-btn{font-size:12px;padding:12px 15px}}
 @media(max-width:390px){.nav-links>li>a{font-size:13.5px}.appointment-btn{font-size:11px;padding:11px 12px}}
 
@@ -2177,6 +2177,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid rgba(52,91,145,.38); 
     .facilities-content h2, .message-content h2, .location-content h2 { font-size: clamp(27px,6vw,36px); }
     .cta-title h2 { font-size: 26px; }
 }
+
 @media(max-width:420px){
     .facilities-content h2, .message-content h2, .location-content h2 { font-size: 28px; }
     .cta-title h2 { font-size: 24px; }
@@ -2901,8 +2902,62 @@ img,picture,video,iframe{max-width:100%}
 .procedure-card:hover{transform:translateY(-4px);border-color:#b9cbe2;box-shadow:0 16px 34px rgba(12,35,73,.1)}
 .procedure-image-slot{position:relative;display:block;aspect-ratio:1.55;overflow:hidden;background:#0c2349}
 .procedure-image-slot>img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+
+/* Keep clinic logos uncropped; give photos frames that match their source shape. */
+.navbar .logo img,.navbar.scrolled .logo img{object-position:center!important;object-fit:contain!important}
+.footer-logo img{object-fit:contain!important}
+.specialty-card img,.doctor-card img,.facilities-image img,.booking-image img,
+.featured-image img,.blog-card img,.blog-card .blog-image img,.insights-image img,
+.intro-image img,.story-image img,.different-image img,.commitment-grid>img,
+.philosophy-grid>img,.quality-grid>img,.approach-image img,
+.service-overview-image img,.service-approach-image img,
+.facility-overview-image>img,.facility-preparation-image img{
+    object-fit:cover!important;
+    object-position:center!important;
+    transform:none!important;
+}
+.specialty-card img{width:124px!important;min-width:124px!important;height:78px!important;border-radius:10px}
+.doctors-section .doctor-card>img,#doctors .doctor-card>img{height:auto!important;aspect-ratio:3/2;object-fit:cover!important}
+.doctor-placeholder-visual{height:auto!important;aspect-ratio:3/2}
+.booking-page .booking-image{height:auto!important;min-height:0!important;aspect-ratio:16/10;overflow:hidden}
+.booking-page .booking-side{grid-template-rows:auto 1fr!important;align-content:stretch}
+.booking-page .booking-image img{width:100%;height:100%;object-fit:cover!important}
+.intro-image,.story-image,.different-image,.approach-image{height:auto!important;min-height:0!important;aspect-ratio:16/9}
+.intro-image img,.story-image img,.different-image img,.approach-image img{width:100%;height:100%;min-height:0!important;object-fit:cover!important}
+.commitment-grid>img,.philosophy-grid>img,.quality-grid>img{width:100%;height:auto!important;min-height:0!important;aspect-ratio:16/9;object-fit:cover!important}
+.featured-image,.blog-image,.insights-image{height:auto!important;min-height:0!important;aspect-ratio:1.58;overflow:hidden}
+.featured-image img,.blog-image img,.insights-image img{width:100%;height:100%;min-height:0!important;object-fit:cover!important}
+.facilities-image img{height:auto!important;aspect-ratio:1.58;object-fit:cover!important}
+.facility-overview-image,.facility-preparation-image{height:auto!important;aspect-ratio:1.58;overflow:hidden}
+.facility-overview-image>img,.facility-preparation-image img{width:100%;height:100%;object-fit:cover!important}
+.home-hero .hero-bg-layer{background-size:auto 100%;background-position:right center;transform:none!important}
+.contact-hero,.about-hero-bg,.blog-hero-bg,.booking-hero-bg,.doctor-hero-bg{
+    background-size:100% 100%,auto 100%;
+    background-position:center,right center;
+}
+@media(max-width:760px){
+    .specialty-card img{width:108px!important;min-width:108px!important;height:68px!important}
+    .doctors-section .doctor-card>img,#doctors .doctor-card>img{height:auto!important;aspect-ratio:3/2}
+    .doctor-placeholder-visual{height:auto!important;aspect-ratio:3/2}
+    .booking-page .booking-image{height:auto!important;min-height:0!important;aspect-ratio:16/10}
+    .booking-page .booking-side{grid-template-rows:auto auto!important}
+    .intro-image,.story-image,.different-image,.approach-image{height:auto!important;min-height:0!important;aspect-ratio:16/9}
+    .featured-image,.blog-image,.insights-image{height:auto!important;min-height:0!important;aspect-ratio:1.58}
+    .home-hero .hero-bg-layer{background-size:100% auto;background-position:center bottom}
+    .contact-hero,.about-hero-bg,.blog-hero-bg,.booking-hero-bg,.doctor-hero-bg{
+        background-size:100% 100%,100% auto;
+        background-position:center,center bottom;
+    }
+}
 .procedure-content{position:relative;min-height:78px;padding:18px 42px 18px 18px}
 .procedure-card h3{margin:0;color:var(--navy);font-size:15px;line-height:1.45;font-weight:650}
 .procedure-number{position:absolute;top:18px;right:16px;color:#91a4bb;font-size:11px;font-weight:700;letter-spacing:.1em}
 @media(max-width:1000px){.procedure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.procedure-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.procedure-content{min-height:82px;padding:15px 34px 15px 12px}.procedure-card h3{font-size:13px}.procedure-number{top:14px;right:12px;font-size:10px}}
+
+/* Use the supplied horizontal logo in the navbar and footer. */
+.navbar .logo{background:transparent!important;box-shadow:none!important;padding:0!important}
+.navbar .logo .site-logo{display:block!important;width:clamp(180px,18vw,225px)!important;height:60px!important;max-width:100%;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;object-fit:cover!important;object-position:center!important;mix-blend-mode:multiply}
+.navbar.scrolled .logo .site-logo{width:clamp(180px,18vw,225px)!important;height:60px!important;object-fit:cover!important;object-position:center!important;mix-blend-mode:multiply}
+.footer-logo img{display:block;width:250px!important;height:68px!important;max-width:100%;padding:0;border:0;border-radius:8px;background:#fff;object-fit:cover!important;object-position:center!important}
+@media(max-width:650px){.navbar .logo .site-logo,.navbar.scrolled .logo .site-logo{width:150px!important;height:48px!important}.footer-logo img{width:225px!important;height:62px!important}}
