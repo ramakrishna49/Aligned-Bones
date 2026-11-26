@@ -2897,11 +2897,14 @@ img,picture,video,iframe{max-width:100%}
 /* Procedure cards add a clear overview of the clinic's orthopaedic surgery scope. */
 .procedures-section{position:relative;overflow:hidden;background:linear-gradient(180deg,#f5f8fc 0%,#fff 100%)}
 .procedure-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.procedure-card{position:relative;display:flex;min-height:176px;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:13px;overflow:hidden;padding:24px;border:1px solid #e0e8f2;border-radius:18px;background:#fff;box-shadow:0 10px 28px rgba(12,35,73,.045);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.procedure-card{position:relative;display:flex;min-width:0;flex-direction:column;overflow:hidden;border:1px solid #e0e8f2;border-radius:18px;background:#fff;box-shadow:0 10px 28px rgba(12,35,73,.045);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
 .procedure-card:hover{transform:translateY(-4px);border-color:#b9cbe2;box-shadow:0 16px 34px rgba(12,35,73,.1)}
-.procedure-card>i{display:grid;width:44px;height:44px;place-items:center;border-radius:13px;background:#edf3fa;color:var(--navy);font-size:19px}
-.procedure-card h3{max-width:240px;margin:0;color:var(--navy);font-size:16px;line-height:1.4;font-weight:650}
-.procedure-card h3 span{display:block;color:var(--text-light);font-size:13px;font-weight:500}
-.procedure-number{position:absolute;top:20px;right:22px;color:#91a4bb;font-size:12px;font-weight:700;letter-spacing:.1em}
+.procedure-image-slot{position:relative;display:grid;aspect-ratio:1.55;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 70% 24%,rgba(255,255,255,.2),transparent 38%),linear-gradient(145deg,#315581,#0c2349);color:rgba(255,255,255,.8)}
+.procedure-image-slot::before,.procedure-image-slot::after{position:absolute;inset:auto -16% -72% 26%;height:100%;border:1px solid rgba(255,255,255,.13);border-radius:50%;content:""}
+.procedure-image-slot::after{inset:auto -6% -86% 15%;border-color:rgba(255,255,255,.09)}
+.procedure-image-slot>i{z-index:1;font-size:42px;filter:drop-shadow(0 6px 12px rgba(0,0,0,.18))}
+.procedure-content{position:relative;min-height:78px;padding:18px 42px 18px 18px}
+.procedure-card h3{margin:0;color:var(--navy);font-size:15px;line-height:1.45;font-weight:650}
+.procedure-number{position:absolute;top:18px;right:16px;color:#91a4bb;font-size:11px;font-weight:700;letter-spacing:.1em}
 @media(max-width:1000px){.procedure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.procedure-grid{grid-template-columns:1fr;gap:12px}.procedure-card{min-height:142px;padding:20px}.procedure-card h3{font-size:15px}}
+@media(max-width:520px){.procedure-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.procedure-image-slot{aspect-ratio:1.1}.procedure-image-slot>i{font-size:34px}.procedure-content{min-height:82px;padding:15px 34px 15px 12px}.procedure-card h3{font-size:13px}.procedure-number{top:14px;right:12px;font-size:10px}}
