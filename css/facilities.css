@@ -1,6 +1,6 @@
 /* Distinct facility-detail layout */
 .facility-page{--facility-accent:var(--accent);--facility-soft:#edf2f9}
-.facility-hero{position:relative;min-height:545px;overflow:hidden;background:linear-gradient(105deg,rgba(5,29,46,.96) 0%,rgba(5,35,52,.86) 52%,rgba(5,35,52,.28) 100%),url('../images/facilities.webp') center 48%/cover no-repeat}
+.facility-hero{position:relative;min-height:545px;overflow:hidden;background:linear-gradient(105deg,rgba(5,29,46,.96) 0%,rgba(5,35,52,.86) 52%,rgba(5,35,52,.28) 100%),url('../images/branded/facilities.jpg') center 48%/cover no-repeat}
 .facility-hero:after{position:absolute;right:-130px;bottom:-270px;width:500px;height:500px;border:1px solid rgba(183,203,232,.3);border-radius:50%;box-shadow:0 0 0 45px rgba(183,203,232,.04),0 0 0 90px rgba(183,203,232,.035);content:"";pointer-events:none}
 .facility-hero .container{position:relative;z-index:1}.facility-hero .hero-content{max-width:720px;padding-top:105px}.facility-hero h1{max-width:720px;margin:12px 0 18px;color:#fff;font-size:clamp(45px,5.4vw,68px);line-height:1.02}
 .facility-hero .hero-content>p{max-width:600px;margin-bottom:23px;color:#e4edf2;font-size:14px;line-height:1.85}.facility-hero .breadcrumb{display:flex;align-items:center;gap:10px;margin-bottom:22px;color:#d9e7ec;font-size:11px}.facility-hero .breadcrumb a{color:#fff}.facility-hero .breadcrumb span,.facility-hero .breadcrumb i{color:var(--accent-light)}
@@ -21,7 +21,7 @@
 @media(max-width:600px){.facility-hero{min-height:520px}.facility-hero .hero-content{padding-top:100px}.facility-hero-mark{display:none}.facility-hero h1{font-size:43px}.facility-hero .hero-content>p{font-size:13px}.facility-card-grid,.facility-step-grid{grid-template-columns:1fr}.facility-overview-image,.facility-preparation-image{height:260px}.facility-cta{padding-bottom:50px}.facility-cta-actions{width:100%;flex-direction:column}.facility-cta-actions .btn{width:100%}}
 
 /* Shared navy and white facility detail styling */
-.facility-hero { background-image: linear-gradient(105deg,rgba(7,23,47,.96) 0%,rgba(12,35,73,.86) 52%,rgba(12,35,73,.30) 100%),url('../images/facilities.webp'); }
+.facility-hero { background-image: linear-gradient(105deg,rgba(7,23,47,.96) 0%,rgba(12,35,73,.86) 52%,rgba(12,35,73,.30) 100%),url('../images/branded/facilities.jpg'); }
 .facility-card, .facility-step, .facility-faq .faq-item { border-radius: 18px; }
 .facility-card h3, .facility-step h3 { font-size: 21px; letter-spacing: -.015em; }
 .facility-card p, .facility-step p, .facility-preparation-copy li { font-size: 13px; }

@@ -1,7 +1,7 @@
 /* Consolidated service and facility category landing pages */
 .catalog-page{background:#fff}
 .catalog-hero{position:relative;isolation:isolate;overflow:hidden;min-height:440px;padding:110px 0 64px;background:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/hero-spine-doctor.webp') center 42%/cover no-repeat;color:#fff}
-.facility-category-page .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/facilities.webp') center 48%/cover no-repeat}
+.facility-category-page .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/facilities.jpg') center 48%/cover no-repeat}
 .catalog-hero:before{position:absolute;z-index:-1;right:-150px;bottom:-340px;width:590px;height:590px;border:1px solid rgba(183,203,232,.3);border-radius:50%;box-shadow:0 0 0 42px rgba(183,203,232,.045),0 0 0 84px rgba(183,203,232,.035);content:""}
 .catalog-hero .container{position:relative}
 .catalog-breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 30px;color:#d7e2ef;font-size:11px}
@@ -274,7 +274,7 @@
 }
 @media(max-width:650px){
  .catalog-hero{background-image:linear-gradient(105deg,rgba(5,24,45,.97),rgba(5,24,45,.87)),url('../images/hero-spine-doctor.webp')}
- .facility-category-page .catalog-hero{background-image:linear-gradient(105deg,rgba(5,24,45,.97),rgba(5,24,45,.87)),url('../images/facilities.webp')}
+ .facility-category-page .catalog-hero{background-image:linear-gradient(105deg,rgba(5,24,45,.97),rgba(5,24,45,.87)),url('../images/branded/facilities.jpg')}
 }
 
 /* A single compact enquiry panel replaces the repeated visit steps and footer CTA. */

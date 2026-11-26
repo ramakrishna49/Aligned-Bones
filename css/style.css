@@ -1685,7 +1685,7 @@ button {
 /* ---------- Contact Hero ---------- */
 .contact-hero {
     min-height: 460px;
-    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.75), rgba(5,27,49,.25)), url('../images/contact-hero.webp') center/cover no-repeat;
+    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.75), rgba(5,27,49,.25)), url('../images/branded/contact-hero.jpg') center/cover no-repeat;
 }
 
 /* ---------- Page Hero Backgrounds ---------- */
@@ -1701,7 +1701,7 @@ button {
 }
 
 .about-hero-bg {
-    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.76), rgba(5,27,49,.15)), url('../images/about-hero.webp') center/cover no-repeat;
+    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.76), rgba(5,27,49,.15)), url('../images/branded/about-hero.jpg') center/cover no-repeat;
     min-height: 540px;
     position: relative;
     display: flex;
@@ -1709,7 +1709,7 @@ button {
 }
 
 .blog-hero-bg {
-    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.75), rgba(5,27,49,.2)), url('../images/blog-hero.webp') center/cover no-repeat;
+    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.75), rgba(5,27,49,.2)), url('../images/branded/blog-hero.jpg') center/cover no-repeat;
     min-height: 490px;
     position: relative;
     display: flex;
@@ -1717,7 +1717,7 @@ button {
 }
 
 .booking-hero-bg {
-    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.75), rgba(5,27,49,.2)), url('../images/appointment-hero.webp') center/cover no-repeat;
+    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.75), rgba(5,27,49,.2)), url('../images/branded/appointment-hero.jpg') center/cover no-repeat;
     min-height: 450px;
     position: relative;
     display: flex;
@@ -1725,7 +1725,7 @@ button {
 }
 
 .doctor-hero-bg {
-    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.75), rgba(5,27,49,.2)), url('../images/doctors-hero.webp') center/cover no-repeat;
+    background: linear-gradient(90deg, rgba(5,27,49,.96), rgba(5,27,49,.75), rgba(5,27,49,.2)), url('../images/branded/doctors-hero.jpg') center/cover no-repeat;
     min-height: 500px;
     position: relative;
     display: flex;
@@ -2826,11 +2826,11 @@ img,picture,video,iframe{max-width:100%}
  .home-hero{min-height:620px}
  .home-hero::before{background:linear-gradient(90deg,rgba(5,24,45,.98) 0%,rgba(5,24,45,.94) 44%,rgba(5,24,45,.67) 68%,rgba(5,24,45,.32) 100%)}
  .home-hero .hero-bg-layer{background-position:75% center;background-size:auto 100%;transform:none}
- .contact-hero{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/contact-hero.webp')}
- .about-hero-bg{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/about-hero.webp')}
- .blog-hero-bg{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/blog-hero.webp')}
- .booking-hero-bg{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/appointment-hero.webp')}
- .doctor-hero-bg{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/doctors-hero.webp')}
+ .contact-hero{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/branded/contact-hero.jpg')}
+ .about-hero-bg{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/branded/about-hero.jpg')}
+ .blog-hero-bg{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/branded/blog-hero.jpg')}
+ .booking-hero-bg{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/branded/appointment-hero.jpg')}
+ .doctor-hero-bg{background-image:linear-gradient(90deg,rgba(5,24,45,.95),rgba(5,24,45,.82)),url('../images/branded/doctors-hero.jpg')}
 }
 
 @media(max-width:650px){
