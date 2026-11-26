@@ -2893,3 +2893,15 @@ img,picture,video,iframe{max-width:100%}
 .navbar .logo img,.navbar.scrolled .logo img{width:clamp(145px,18vw,220px)!important;height:58px!important;object-fit:cover;object-position:center}
 .footer-logo img{width:210px!important;height:78px!important;object-fit:cover;object-position:center;padding:0;border:0;border-radius:8px;background:#fff}
 @media(max-width:650px){.navbar .logo img,.navbar.scrolled .logo img{width:145px!important;height:48px!important}}
+
+/* Procedure cards add a clear overview of the clinic's orthopaedic surgery scope. */
+.procedures-section{position:relative;overflow:hidden;background:linear-gradient(180deg,#f5f8fc 0%,#fff 100%)}
+.procedure-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.procedure-card{position:relative;display:flex;min-height:176px;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:13px;overflow:hidden;padding:24px;border:1px solid #e0e8f2;border-radius:18px;background:#fff;box-shadow:0 10px 28px rgba(12,35,73,.045);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.procedure-card:hover{transform:translateY(-4px);border-color:#b9cbe2;box-shadow:0 16px 34px rgba(12,35,73,.1)}
+.procedure-card>i{display:grid;width:44px;height:44px;place-items:center;border-radius:13px;background:#edf3fa;color:var(--navy);font-size:19px}
+.procedure-card h3{max-width:240px;margin:0;color:var(--navy);font-size:16px;line-height:1.4;font-weight:650}
+.procedure-card h3 span{display:block;color:var(--text-light);font-size:13px;font-weight:500}
+.procedure-number{position:absolute;top:20px;right:22px;color:#91a4bb;font-size:12px;font-weight:700;letter-spacing:.1em}
+@media(max-width:1000px){.procedure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.procedure-grid{grid-template-columns:1fr;gap:12px}.procedure-card{min-height:142px;padding:20px}.procedure-card h3{font-size:15px}}
