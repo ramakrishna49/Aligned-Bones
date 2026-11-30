@@ -2304,6 +2304,13 @@ button:focus-visible, a:focus-visible { outline: 3px solid rgba(52,91,145,.38); 
 .footer-legal{display:flex;align-items:center;gap:22px;color:#c6d0df}
 .footer-credit{text-align:right;color:#aebbd0}
 .footer-credit strong{color:#fff;font-weight:650}
+.footer-credit-link{color:inherit;text-decoration:none}
+.footer-credit-link:hover strong,.footer-credit-link:focus-visible strong{color:#d7e4f4;text-decoration:underline;text-underline-offset:3px}
+.contact-address-actions{display:grid;gap:8px;margin-top:16px}
+.contact-address-actions a{display:flex;min-height:38px;align-items:center;gap:9px;padding:8px 11px;border:1px solid #e0e7f0;border-radius:9px;background:#f7f9fc;color:#0c2349;font-size:11px;font-weight:700;text-decoration:none;transition:background .2s ease,border-color .2s ease,color .2s ease}
+.contact-address-actions a i{width:16px;color:#345b91;text-align:center}
+.contact-address-actions a:hover,.contact-address-actions a:focus-visible{border-color:#345b91;background:#0c2349;color:#fff!important}
+.contact-address-actions a:hover i,.contact-address-actions a:focus-visible i{color:#fff}
 .footer-top-link{color:#cbd6e5}
 @media(max-width:1000px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 48px}.footer-brand{max-width:430px}}
 @media(max-width:650px){.footer{padding-top:38px}.footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px;padding-bottom:30px}.footer-brand{grid-column:1/-1;max-width:100%}.footer-bottom{grid-template-columns:1fr;justify-items:start;gap:10px;padding:18px 0}.footer-credit{text-align:left}.footer-legal{gap:18px}}
@@ -2975,3 +2982,7 @@ img,picture,video,iframe{max-width:100%}
 .navbar.scrolled .logo .site-logo{width:clamp(180px,18vw,225px)!important;height:60px!important;object-fit:cover!important;object-position:center!important;mix-blend-mode:multiply}
 .footer-logo img{display:block;width:250px!important;height:68px!important;max-width:100%;padding:0;border:0;border-radius:8px;background:#fff;object-fit:cover!important;object-position:center!important}
 @media(max-width:650px){.navbar .logo .site-logo,.navbar.scrolled .logo .site-logo{width:150px!important;height:48px!important}.footer-logo img{width:225px!important;height:62px!important}}
+
+/* Interactive social link and footer credit states. */
+.footer-socials a{display:grid;width:36px;height:36px;place-items:center;border:1px solid rgba(255,255,255,.25);border-radius:50%;background:rgba(255,255,255,.07);color:#fff;font-size:15px;text-decoration:none;transition:var(--transition)}
+.footer-socials a:hover,.footer-socials a:focus-visible{transform:translateY(-2px);border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.16);color:#fff!important}

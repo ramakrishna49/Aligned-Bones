@@ -300,6 +300,16 @@
 @keyframes catalog-category-marquee{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.catalog-jump-track{animation-name:catalog-category-marquee!important;animation-duration:40s!important;animation-timing-function:linear!important;animation-iteration-count:infinite!important}}
 
+/* Keep topic markers calm at rest, then make the active topic obvious on hover, tap, or keyboard focus. */
+.service-category-page .catalog-card-top>i,.facility-category-page .catalog-card-top>i{border-color:#dce5ef;background:#fff;color:#8292a7;transition:background .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease,transform .2s ease}
+.service-category-page .catalog-card-top>span,.facility-category-page .catalog-card-top>span{transition:color .2s ease,transform .2s ease}
+.service-category-page .catalog-card:hover .catalog-card-top>i,.service-category-page .catalog-card:focus-within .catalog-card-top>i,.service-category-page .catalog-card:active .catalog-card-top>i{transform:scale(1.06);border-color:#0c2349;background:#0c2349;color:#fff;box-shadow:0 6px 16px rgba(12,35,73,.18)}
+.service-category-page .catalog-card:hover .catalog-card-top>span,.service-category-page .catalog-card:focus-within .catalog-card-top>span,.service-category-page .catalog-card:active .catalog-card-top>span{color:#0c2349;transform:translateY(-1px)}
+.facility-category-page .catalog-card:hover .catalog-card-top>i,.facility-category-page .catalog-card:focus-within .catalog-card-top>i,.facility-category-page .catalog-card:active .catalog-card-top>i{transform:scale(1.06);border-color:#37647b;background:#37647b;color:#fff;box-shadow:0 6px 16px rgba(21,60,80,.18)}
+.facility-category-page .catalog-card:hover .catalog-card-top>span,.facility-category-page .catalog-card:focus-within .catalog-card-top>span,.facility-category-page .catalog-card:active .catalog-card-top>span{color:#37647b;transform:translateY(-1px)}
+.catalog-jump nav a:hover,.catalog-jump nav a:focus-visible,.catalog-jump nav a:active{border-color:#0c2349;background:#0c2349;color:#fff!important;box-shadow:0 5px 14px rgba(12,35,73,.16)}
+.catalog-next-actions .btn-white:hover,.catalog-next-actions .btn-white:focus-visible,.catalog-hero-actions .btn-white:hover,.catalog-hero-actions .btn-white:focus-visible,.catalog-cta-actions .btn-white:hover,.catalog-cta-actions .btn-white:focus-visible{background:#dce7f4!important;color:#0c2349!important;box-shadow:0 8px 20px rgba(255,255,255,.16);transform:translateY(-2px)}
+
 /* Use a category-specific hero so each landing page image matches its topics. */
 body.category-joint-mobility .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/service-joint.jpg')}
 body.category-conditions-inflammation .catalog-hero{background-image:linear-gradient(112deg,rgba(7,23,47,.98),rgba(12,35,73,.91) 58%,rgba(12,35,73,.66)),url('../images/branded/service-inflammation.jpg')}

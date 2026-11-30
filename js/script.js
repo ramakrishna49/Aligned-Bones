@@ -276,12 +276,43 @@ if (dateInput) {
     dateInput.min = localToday;
 }
 
+/* ---------- Shared validation for appointment and contact requests ---------- */
+const namePattern = /^[\p{L}\p{M}][\p{L}\p{M} .'’\-]{0,78}[\p{L}\p{M}]$/u;
+const emailWithDomainPattern = /^[^\s@]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/;
+const hasLetterPattern = /\p{L}/u;
+
+function attachFormValidation(form, fields) {
+    if (!form) return () => {};
+
+    const refreshValidity = () => {
+        fields.forEach(({ element, validate, optional = false }) => {
+            const value = element.value.trim();
+            element.setCustomValidity(!value && optional ? "" : validate(value));
+        });
+    };
+
+    form.addEventListener("input", refreshValidity);
+    form.addEventListener("change", refreshValidity);
+    form.addEventListener("focusout", refreshValidity);
+    refreshValidity();
+    return refreshValidity;
+}
+
 /* ---------- Booking Form -> WhatsApp (booking.html only) ---------- */
 const bookingForm = document.getElementById("bookingForm");
+const refreshBookingValidity = attachFormValidation(bookingForm, [
+    { element: document.getElementById("patientName"), validate: value => namePattern.test(value) ? "" : "Enter a name using letters, spaces, apostrophes, or hyphens." },
+    { element: document.getElementById("patientPhone"), validate: value => /^\d{10}$/.test(value) ? "" : "Enter exactly 10 digits for the mobile number." },
+    { element: document.getElementById("patientEmail"), optional: true, validate: value => emailWithDomainPattern.test(value) ? "" : "Enter an email address with a valid domain ending, such as .com or .in." },
+    { element: document.getElementById("patientAge"), validate: value => Number.isInteger(Number(value)) && Number(value) >= 1 && Number(value) <= 120 ? "" : "Enter an age from 1 to 120." },
+    { element: document.getElementById("consultation"), validate: value => value ? "" : "Please select a consultation type." },
+    { element: document.getElementById("patientMessage"), optional: true, validate: value => hasLetterPattern.test(value) ? "" : "Please include at least one letter in your message." }
+]);
 if (bookingForm) {
     bookingForm.addEventListener("submit", function (e) {
         e.preventDefault();
 
+        refreshBookingValidity();
         if (!this.reportValidity()) return;
 
         const name = document.getElementById("patientName").value.trim();
@@ -320,11 +351,19 @@ if (bookingForm) {
 /* ---------- Contact Form -> WhatsApp (contact.html only) ---------- */
 const contactForm = document.getElementById("contactForm");
 const formMessage = document.getElementById("formMessage");
+const refreshContactValidity = attachFormValidation(contactForm, [
+    { element: document.getElementById("fullName"), validate: value => namePattern.test(value) ? "" : "Enter a name using letters, spaces, apostrophes, or hyphens." },
+    { element: document.getElementById("phone"), validate: value => /^\d{10}$/.test(value) ? "" : "Enter exactly 10 digits for the mobile number." },
+    { element: document.getElementById("email"), validate: value => emailWithDomainPattern.test(value) ? "" : "Enter an email address with a valid domain ending, such as .com or .in." },
+    { element: document.getElementById("subject"), validate: value => value ? "" : "Please select an enquiry type." },
+    { element: document.getElementById("message"), validate: value => hasLetterPattern.test(value) ? "" : "Please include at least one letter in your message." }
+]);
 
 if (contactForm) {
     contactForm.addEventListener("submit", function (e) {
         e.preventDefault();
 
+        refreshContactValidity();
         if (!this.reportValidity()) return;
 
         const name = document.getElementById("fullName").value.trim();

@@ -14,8 +14,8 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=20261126.11">
-    <link rel="stylesheet" href="css/catalog.css?v=20261126.3">
+    <link rel="stylesheet" href="css/style.css?v=20261130.2">
+    <link rel="stylesheet" href="css/catalog.css?v=20261130.1">
     <link rel="stylesheet" href="css/legal.css">
 </head>
 <body>
@@ -131,17 +131,17 @@
                     <div class="form-row">
                         <div class="form-group">
                             <label for="fullName">Full Name *</label>
-                            <input type="text" id="fullName" name="name" placeholder="Enter your name" required>
+                            <input type="text" id="fullName" name="name" placeholder="Enter your name" maxlength="80" autocomplete="name" required>
                         </div>
                         <div class="form-group">
                             <label for="phone">Phone Number *</label>
-                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" pattern="[0-9+\-\s]{10,15}" required>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter 10-digit mobile number" inputmode="numeric" autocomplete="tel-national" minlength="10" maxlength="10" pattern="[0-9]{10}" title="Enter exactly 10 digits" required>
                         </div>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
                             <label for="email">Email Address *</label>
-                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" maxlength="254" autocomplete="email" required>
                         </div>
                         <div class="form-group">
                             <label for="subject">Enquiry Type *</label>
@@ -182,7 +182,7 @@
             <div class="contact-info-grid">
                 <article class="info-card reveal"><div class="info-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div><h3>Call Us</h3><p>Speak with the clinic team.<br><br><a href="tel:+918296325500">+91 82963 25500</a></p></article>
                 <article class="info-card reveal"><div class="info-icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></div><h3>WhatsApp</h3><p>Message the clinic for appointments and enquiries.<br><br><a href="https://wa.me/918296325500" target="_blank" rel="noopener noreferrer">Chat with our team</a></p></article>
-                <article class="info-card reveal"><div class="info-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div><h3>Clinic Address</h3><p>No. 36, Road No. 9, beside TotalEnergies fuel station lane, New Gurappanapalya, Bannerghatta Road, Bengaluru 560029.</p></article>
+                <article class="info-card reveal"><div class="info-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div><h3>Clinic Address</h3><p>No. 36, Road No. 9, beside TotalEnergies fuel station lane, New Gurappanapalya, Bannerghatta Road, Bengaluru 560029.</p><div class="contact-address-actions"><a href="https://www.google.com/maps/search/?api=1&amp;query=12.9213220873894%2C77.59860137484048" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i> Get Directions</a><a href="https://wa.me/918296325500" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a><a href="tel:+918296325500"><i class="fa-solid fa-phone" aria-hidden="true"></i> Call Us</a></div></article>
                 <article class="info-card reveal"><div class="info-icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></div><h3>Working Hours</h3><p><strong>Monday–Saturday</strong> · 10:00 am–11:00 pm<br><strong>Sunday</strong> · 10:00 am–2:00 pm</p></article>
             </div>
         </div>
@@ -216,7 +216,7 @@
                     <p>Move without pain, live without limits. Aligned Bones is an orthopedic clinic focused on spine, joint and musculoskeletal care.</p>
                     
                     <div class="footer-socials" aria-label="Social media">
-                        <span role="img" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></span>
+                        <a href="https://www.instagram.com/aligned_bones/" target="_blank" rel="noopener noreferrer" aria-label="Aligned Bones on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
                         <span role="img" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></span>
                         <span role="img" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></span>
                     </div>
@@ -243,11 +243,11 @@
             <div class="footer-bottom">
                 <span class="footer-copyright">&copy; 2026 Aligned Bones. All Rights Reserved.</span>
                 <div class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></div>
-                <span class="footer-credit">Designed by <strong>Gensar IT Solutions</strong></span>
+                <span class="footer-credit">Designed by <a class="footer-credit-link" href="https://www.gensargroup.com/" target="_blank" rel="noopener noreferrer"><strong>Gensar IT Solutions</strong></a></span>
             </div>
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js?v=20261130.1"></script>
 </body>
 </html>

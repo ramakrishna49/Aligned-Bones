@@ -14,8 +14,8 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css?v=20261130.1">
-    <link rel="stylesheet" href="css/catalog.css?v=20261126.3">
+    <link rel="stylesheet" href="css/style.css?v=20261130.2">
+    <link rel="stylesheet" href="css/catalog.css?v=20261130.1">
 </head>
 <body class="booking-page">
 
@@ -105,21 +105,21 @@
                     <div class="form-row">
                         <div class="form-group">
                             <label for="patientName">Patient Name *</label>
-                            <input type="text" id="patientName" placeholder="Enter full name" required>
+                            <input type="text" id="patientName" placeholder="Enter full name" maxlength="80" autocomplete="name" required>
                         </div>
                         <div class="form-group">
                             <label for="patientPhone">Mobile Number *</label>
-                            <input type="tel" id="patientPhone" placeholder="Enter mobile number" pattern="[0-9+\-\s]{10,15}" required>
+                            <input type="tel" id="patientPhone" placeholder="Enter 10-digit mobile number" inputmode="numeric" autocomplete="tel-national" minlength="10" maxlength="10" pattern="[0-9]{10}" title="Enter exactly 10 digits" required>
                         </div>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
                             <label for="patientEmail">Email Address</label>
-                            <input type="email" id="patientEmail" placeholder="Enter email address">
+                            <input type="email" id="patientEmail" placeholder="Enter email address" maxlength="254" autocomplete="email">
                         </div>
                         <div class="form-group">
                             <label for="patientAge">Age</label>
-                            <input type="number" id="patientAge" min="1" max="120" placeholder="Enter age">
+                            <input type="number" id="patientAge" min="1" max="120" step="1" placeholder="Enter age" required>
                         </div>
                     </div>
                     <div class="form-row">
@@ -329,7 +329,7 @@
                     <p>Move without pain, live without limits. Aligned Bones is an orthopedic clinic focused on spine, joint and musculoskeletal care.</p>
                     
                     <div class="footer-socials" aria-label="Social media">
-                        <span role="img" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></span>
+                        <a href="https://www.instagram.com/aligned_bones/" target="_blank" rel="noopener noreferrer" aria-label="Aligned Bones on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
                         <span role="img" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></span>
                         <span role="img" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></span>
                     </div>
@@ -356,11 +356,11 @@
             <div class="footer-bottom">
                 <span class="footer-copyright">&copy; 2026 Aligned Bones. All Rights Reserved.</span>
                 <div class="footer-legal"><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-service.html">Terms of Service</a></div>
-                <span class="footer-credit">Designed by <strong>Gensar IT Solutions</strong></span>
+                <span class="footer-credit">Designed by <a class="footer-credit-link" href="https://www.gensargroup.com/" target="_blank" rel="noopener noreferrer"><strong>Gensar IT Solutions</strong></a></span>
             </div>
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js?v=20261130.1"></script>
 </body>
 </html>
